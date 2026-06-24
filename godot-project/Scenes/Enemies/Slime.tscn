@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://slime"]
+
+[ext_resource type="PackedScene" id="1" path="res://Scenes/Enemies/BaseEnemy.tscn"]
+
+[node name="Slime" instance=ExtResource("1")]
+enemy_name = "Slime"
+max_health = 30
+damage = 5
+move_speed = 50
+experience_reward = 15
+gold_reward = 2

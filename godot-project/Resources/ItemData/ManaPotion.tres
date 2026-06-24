@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://dpotionmp"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Items/ItemResource.gd"]
+
+[resource]
+script = ExtResource("1")
+item_id = "potion_mp"
+item_name = "Poción de Maná"
+item_type = 2
+description = "Restaura 30 puntos de maná."
+icon_path = ""
+value = 20
+stackable = true
+max_stack = 99
+effects = {"mana": 30}

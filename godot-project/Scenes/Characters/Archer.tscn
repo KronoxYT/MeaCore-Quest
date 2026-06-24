@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0archerx7y1"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Characters/Player.tscn" id="1"]
+
+[node name="Archer" instance=ExtResource("1")]
+move_speed = 220.0
+max_health = 100
+max_mana = 60
+dodge_cooldown = 1.2

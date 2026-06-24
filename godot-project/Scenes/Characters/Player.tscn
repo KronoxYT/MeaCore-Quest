@@ -1,0 +1,78 @@
+[gd_scene load_steps=12 format=3 uid="uid://dohbk8fn050cb"]
+
+[ext_resource type="Script" path="res://Scripts/Characters/Player.gd" id="1_dcs3b"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/StateMachine.gd" id="2_m7hc3"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/IdleState.gd" id="3_lnp1g"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/RunState.gd" id="4_dfx2l"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/AttackState.gd" id="5_65hng"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/HurtState.gd" id="6_tacp2"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/DeathState.gd" id="7_mxf7f"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/DodgeState.gd" id="8_2jtb5"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/SkillState.gd" id="9_3abcx"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+
+[sub_resource type="RectangleShape2D" id="2"]
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 3
+collision_mask = 1
+script = ExtResource("1_dcs3b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("2_m7hc3")
+initial_state = NodePath("IdleState")
+
+[node name="IdleState" type="Node" parent="StateMachine"]
+script = ExtResource("3_lnp1g")
+
+[node name="RunState" type="Node" parent="StateMachine"]
+script = ExtResource("4_dfx2l")
+
+[node name="AttackState" type="Node" parent="StateMachine"]
+script = ExtResource("5_65hng")
+
+[node name="HurtState" type="Node" parent="StateMachine"]
+script = ExtResource("6_tacp2")
+
+[node name="DeathState" type="Node" parent="StateMachine"]
+script = ExtResource("7_mxf7f")
+
+[node name="DodgeState" type="Node" parent="StateMachine"]
+script = ExtResource("8_2jtb5")
+
+[node name="SkillState" type="Node" parent="StateMachine"]
+script = ExtResource("9_3abcx")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 1
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("2")
+
+[node name="UI" type="Node2D" parent="."]
+
+[node name="HealthBar" type="ProgressBar" parent="UI"]
+offset_left = -25.0
+offset_top = -40.0
+offset_right = 25.0
+offset_bottom = -34.0
+show_percentage = false
+modulate = Color(0.8, 0.1, 0.1, 1)
+
+[node name="ManaBar" type="ProgressBar" parent="UI"]
+offset_left = -25.0
+offset_top = -32.0
+offset_right = 25.0
+offset_bottom = -26.0
+show_percentage = false
+modulate = Color(0.1, 0.3, 0.8, 1)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://dmagestats"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Characters/CharacterStats.gd"]
+
+[resource]
+script = ExtResource("1")
+character_name = "mage"
+display_name = "Mago"
+base_hp = 80
+base_mp = 120
+strength = 2
+dexterity = 4
+intelligence = 12
+vitality = 3
+sprite_sheet_path = "res://Assets/Characters/mage_animation_sheet.png"
+skill_sheet_path = "res://Assets/Skills/mage_healer_skills.png"

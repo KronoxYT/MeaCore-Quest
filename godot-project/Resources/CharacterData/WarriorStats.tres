@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://dwarriorstats"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Characters/CharacterStats.gd"]
+
+[resource]
+script = ExtResource("1")
+character_name = "warrior"
+display_name = "Guerrero"
+base_hp = 150
+base_mp = 30
+strength = 10
+dexterity = 5
+intelligence = 2
+vitality = 8
+sprite_sheet_path = "res://Assets/Characters/warrior_animation_sheet.png"
+skill_sheet_path = "res://Assets/Skills/warrior_paladin_skills.png"

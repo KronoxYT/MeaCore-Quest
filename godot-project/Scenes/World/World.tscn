@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://world"]
+
+[ext_resource type="Texture2D" id="1" path="res://Assets/Tilesets/forest_tileset.png"]
+[ext_resource type="Script" id="2" path="res://Scripts/Enemies/EnemySpawner.gd"]
+[ext_resource type="PackedScene" id="3" path="res://Scenes/UI/HUD.tscn"]
+[ext_resource type="Script" id="4" path="res://Scenes/World/World.gd"]
+
+[sub_resource type="TileSet" id="1"]
+tile_size = Vector2i(16, 16)
+sources/0/type = 0
+sources/0/atlas/texture = ExtResource("1")
+
+[sub_resource type="Environment" id="2"]
+ambient_light_color = Color(0.35, 0.45, 0.55, 1.0)
+ambient_light_energy = 0.6
+background_color = Color(0.2, 0.25, 0.3, 1.0)
+
+[node name="World" type="Node2D"]
+script = ExtResource("4")
+
+[node name="Ground" type="TileMapLayer"]
+tile_set = SubResource("1")
+
+[node name="EnemySpawner" type="Node2D"]
+script = ExtResource("2")
+
+[node name="PlayerSpawn" type="Marker2D"]
+position = Vector2(400, 300)
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="HUD" parent="CanvasLayer" instance=ExtResource("3")]
+
+[node name="WorldEnvironment" type="WorldEnvironment"]
+environment = SubResource("2")

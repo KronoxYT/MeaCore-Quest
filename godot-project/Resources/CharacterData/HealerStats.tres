@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://dhealerstats"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Characters/CharacterStats.gd"]
+
+[resource]
+script = ExtResource("1")
+character_name = "healer"
+display_name = "Sanador"
+base_hp = 90
+base_mp = 110
+strength = 3
+dexterity = 4
+intelligence = 10
+vitality = 5
+sprite_sheet_path = "res://Assets/Characters/healer_animation_sheet.png"
+skill_sheet_path = "res://Assets/Skills/mage_healer_skills.png"

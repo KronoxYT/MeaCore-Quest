@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://dpotionhp"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Items/ItemResource.gd"]
+
+[resource]
+script = ExtResource("1")
+item_id = "potion_hp"
+item_name = "Poción de Vida"
+item_type = 2
+description = "Restaura 50 puntos de vida."
+icon_path = ""
+value = 25
+stackable = true
+max_stack = 99
+effects = {"heal": 50}

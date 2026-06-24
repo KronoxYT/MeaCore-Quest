@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0magex7y1"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Characters/Player.tscn" id="1"]
+
+[node name="Mage" instance=ExtResource("1")]
+move_speed = 190.0
+max_health = 80
+max_mana = 120
+dodge_cooldown = 1.8

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0healerx7y1"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Characters/Player.tscn" id="1"]
+
+[node name="Healer" instance=ExtResource("1")]
+move_speed = 200.0
+max_health = 90
+max_mana = 110
+dodge_cooldown = 1.6

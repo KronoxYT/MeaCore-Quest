@@ -1,0 +1,60 @@
+[gd_scene load_steps=10 format=3 uid="uid://dp8bkfq70ob70"]
+
+[ext_resource type="Script" path="res://Scripts/Enemies/BaseEnemy.gd" id="1"]
+[ext_resource type="Script" path="res://Scripts/Characters/States/StateMachine.gd" id="2"]
+[ext_resource type="Script" path="res://Scripts/Enemies/States/EnemyIdleState.gd" id="3"]
+[ext_resource type="Script" path="res://Scripts/Enemies/States/ChaseState.gd" id="4"]
+[ext_resource type="Script" path="res://Scripts/Enemies/States/EnemyAttackState.gd" id="5"]
+[ext_resource type="Script" path="res://Scripts/Enemies/States/EnemyHurtState.gd" id="6"]
+[ext_resource type="Script" path="res://Scripts/Enemies/States/EnemyDeathState.gd" id="7"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+
+[node name="BaseEnemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("2")
+initial_state = NodePath("IdleState")
+
+[node name="IdleState" type="Node" parent="StateMachine"]
+script = ExtResource("3")
+
+[node name="ChaseState" type="Node" parent="StateMachine"]
+script = ExtResource("4")
+
+[node name="AttackState" type="Node" parent="StateMachine"]
+script = ExtResource("5")
+
+[node name="HurtState" type="Node" parent="StateMachine"]
+script = ExtResource("6")
+
+[node name="DeathState" type="Node" parent="StateMachine"]
+script = ExtResource("7")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 3
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("1")
+
+[node name="UI" type="Node2D" parent="."]
+
+[node name="HealthBar" type="ProgressBar" parent="UI"]
+offset_left = -20.0
+offset_top = -30.0
+offset_right = 20.0
+offset_bottom = -26.0
+show_percentage = false
+modulate = Color(0.8, 0.1, 0.1, 1)

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0roguex7y1"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Characters/Player.tscn" id="1"]
+
+[node name="Rogue" instance=ExtResource("1")]
+move_speed = 250.0
+max_health = 90
+max_mana = 50
+dodge_cooldown = 1.0

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dclxmhpmhfva7"]
+
+[ext_resource type="Script" uid="uid://tlpimymfgpxb" path="res://Scenes/Main/LoginScreen.gd" id="1_ct2gh"]
+[ext_resource type="Texture2D" uid="uid://524siaii0d7a" path="res://Assets/UI/Pantalla de Inicio.png" id="2_wu68q"]
+
+[node name="LoginScreen" type="Control" unique_id=1196824672]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+script = ExtResource("1_ct2gh")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1569338004]
+layout_mode = 1
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_wu68q")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MenuButtons" type="VBoxContainer" parent="." unique_id=1744061602]
+layout_mode = 1
+offset_left = 490.0
+offset_top = 400.0
+offset_right = 790.0
+offset_bottom = 580.0
+theme_override_constants/separation = 16
+
+[node name="PlayButton" type="Button" parent="MenuButtons" unique_id=1060060156]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "JUGAR"
+
+[node name="SettingsButton" type="Button" parent="MenuButtons" unique_id=581617474]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "AJUSTES"
+
+[node name="QuitButton" type="Button" parent="MenuButtons" unique_id=1206780629]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "SALIR"
+
+[node name="VersionLabel" type="Label" parent="." unique_id=1816634880]
+layout_mode = 1
+offset_left = 560.0
+offset_top = 680.0
+offset_right = 720.0
+offset_bottom = 710.0
+theme_override_font_sizes/font_size = 12
+text = "v0.1.0 Alpha"
+horizontal_alignment = 1

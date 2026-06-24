@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0warriorx7y1"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Characters/Player.tscn" id="1"]
+
+[node name="Warrior" instance=ExtResource("1")]
+move_speed = 180.0
+max_health = 150
+max_mana = 30
+dodge_cooldown = 2.0

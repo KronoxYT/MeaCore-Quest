@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://dpaladinstats"]
+
+[ext_resource type="Script" id="1" path="res://Scripts/Characters/CharacterStats.gd"]
+
+[resource]
+script = ExtResource("1")
+character_name = "paladin"
+display_name = "Paladín"
+base_hp = 140
+base_mp = 70
+strength = 8
+dexterity = 4
+intelligence = 4
+vitality = 9
+sprite_sheet_path = "res://Assets/Characters/paladin_animation_sheet.png"
+skill_sheet_path = "res://Assets/Skills/warrior_paladin_skills.png"

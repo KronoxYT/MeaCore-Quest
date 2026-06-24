@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://skeleton"]
+
+[ext_resource type="PackedScene" id="1" path="res://Scenes/Enemies/BaseEnemy.tscn"]
+
+[node name="Skeleton" instance=ExtResource("1")]
+enemy_name = "Skeleton"
+max_health = 60
+damage = 12
+move_speed = 70
+experience_reward = 35
+gold_reward = 5
